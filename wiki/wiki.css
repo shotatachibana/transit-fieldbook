@@ -150,6 +150,10 @@ ul.news li { padding: 6px 0; border-bottom: 1px solid var(--line); }
 .chart .bar { fill: var(--bar); }
 .chart .bar.neg { fill: var(--neg); }
 .chart .hit:hover .bar { opacity: .75; }
+.spark { display: block; }
+.spark polyline { fill: none; stroke: var(--bar); stroke-width: 1.5; stroke-linejoin: round; }
+tr:has(a:target) td { background: rgba(255, 213, 79, .25); }
+a[id^="st-"] { scroll-margin-top: 120px; }
 .chart .grid { stroke: var(--line); stroke-dasharray: 2 3; }
 .chart .axis { stroke: var(--muted); }
 .chart .tick { fill: var(--muted); font-size: 12px; }
