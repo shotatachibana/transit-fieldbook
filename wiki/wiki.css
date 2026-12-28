@@ -1,22 +1,25 @@
 :root {
   color-scheme: light;
   --fg: #000000; --muted: #58635b; --link: #0055d5; --line: #e4ebe6; --subtle: #f2f5f3; --bg: #ffffff;
-  --neg: #cf222e; --bar: #0055d5; --hdr-h: 64px; --bar-h: 44px; --top-h: 108px;
+  --neg: #cf222e; --bar: #0055d5; --hdr-h: 52px; --bar-h: 44px; --top-h: 96px;
   --sans: "Mona Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
   --sys: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     color-scheme: dark;
-    --fg: #f0f6fc; --muted: #9198a1; --link: #4493f8; --line: #3d444d; --subtle: #212830; --bg: #0d1117;
+    --fg: #ffffff; --muted: #a8ada9; --link: #4493f8; --line: #2a2c29; --subtle: #101511; --bg: #000000;
     --neg: #f85149; --bar: #4493f8;
   }
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --fg: #f0f6fc; --muted: #9198a1; --link: #4493f8; --line: #3d444d; --subtle: #212830; --bg: #0d1117;
+  --fg: #ffffff; --muted: #a8ada9; --link: #4493f8; --line: #2a2c29; --subtle: #101511; --bg: #000000;
   --neg: #f85149; --bar: #4493f8;
 }
+/* ダークモードの上のバーの下線はGitHub Docsと同じ緑 */
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .hdr { border-bottom-color: #79e075; } }
+:root[data-theme="dark"] .hdr { border-bottom-color: #79e075; }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html { scroll-padding-top: calc(var(--top-h) + 16px); }
