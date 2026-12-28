@@ -17,9 +17,9 @@
   --fg: #ffffff; --muted: #a8ada9; --link: #4493f8; --line: #2a2c29; --subtle: #101511; --bg: #000000;
   --neg: #f85149; --bar: #4493f8;
 }
-/* ダークモードの上のバーの下線はGitHub Docsと同じ緑 */
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .hdr { border-bottom-color: #79e075; } }
-:root[data-theme="dark"] .hdr { border-bottom-color: #79e075; }
+/* ダークモードの上のバーの下線は，野帳・地図のリンクと同じ青 */
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .hdr { border-bottom-color: #4493f8; } }
+:root[data-theme="dark"] .hdr { border-bottom-color: #4493f8; }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html { scroll-padding-top: calc(var(--top-h) + 16px); }
